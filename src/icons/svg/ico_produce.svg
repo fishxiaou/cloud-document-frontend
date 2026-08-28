@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ico_produce</title>
+    <g id="设计页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="云MES首页" transform="translate(-304.000000, -368.000000)">
+            <g id="生产数据" transform="translate(280.000000, 344.000000)">
+                <g transform="translate(24.000000, 24.000000)">
+                    <circle id="椭圆形" fill="#C8F4FF" cx="16" cy="16" r="16"></circle>
+                    <path d="M16,6 C10.4771525,6 6,10.4771525 6,16 C6,21.5228475 10.4771525,26 16,26 C21.5228475,26 26,21.5228475 26,16 L16,16 L16,6 Z" id="路径" fill="#06C3BD"></path>
+                    <path d="M18,4 C18,9.5228475 22.4771525,14 28,14 L28,4 L18,4 Z" id="形状" fill="#06C3BD" transform="translate(23.000000, 9.000000) scale(-1, -1) translate(-23.000000, -9.000000) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

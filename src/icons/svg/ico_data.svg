@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="18px" height="18px" viewBox="0 0 18 18" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>drawable-xxhdpi/ico_data</title>
+    <g id="登录页" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="云MES首页" transform="translate(-46.000000, -171.000000)">
+            <g id="基础数据" transform="translate(0.000000, 144.000000)">
+                <g id="Page-1" transform="translate(46.000000, 27.000000)">
+                    <rect id="矩形" opacity="0.482194767" x="0" y="0" width="18" height="18"></rect>
+                    <g id="编组-10" transform="translate(1.000000, 1.000000)" fill="currentColor">
+                        <path d="M7,2 C3.13400675,2 0,5.13400675 0,9 C0,12.8659932 3.13400675,16 7,16 C10.8659932,16 14,12.8659932 14,9 L7.5,9 C7.22385763,9 7,8.77614237 7,8.5 L7,2 L7,2 Z" id="路径"></path>
+                        <path d="M8,0 C8,4.418278 11.581722,8 16,8 L16,0.5 C16,0.223857625 15.7761424,-5.07265313e-17 15.5,0 L8,0 L8,0 Z" id="形状" transform="translate(12.000000, 4.000000) scale(-1, -1) translate(-12.000000, -4.000000) "></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

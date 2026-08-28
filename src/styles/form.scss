@@ -1,0 +1,81 @@
+@import './variables.scss';
+@import './mixin.scss';
+
+.el-form-item__label {
+    font-weight: normal;
+    line-height: normal !important;
+    font-size: 13px;
+}
+
+%form-item {
+    display: inline-block;
+    vertical-align: top;
+    margin-bottom: 0;
+}
+
+.line-form {
+    .el-form-item__content {
+        .el-form-item {
+            width: 21.25%;
+            margin-right: 5%;
+            @extend %form-item;
+            &:last-child {
+                margin-right: 0;
+            }
+            .el-input {
+                max-width: 363px;
+            }
+        }
+    }
+}
+
+.inline-form {
+    .el-form-item__content {
+        .el-form-item {
+            width: 45%;
+            margin-right: 10%;
+            @extend %form-item;
+            &:last-child {
+                margin-right: 0;
+            }
+        }
+    }
+}
+
+.form-layout {
+    margin: 13px 35px !important;
+}
+
+%form-box-public {
+	background: #FFFFFF;
+	overflow: hidden;
+}
+
+.form-top {
+	@extend %form-box-public;
+	border-radius: 5px;
+	padding: 15px 20px;
+	border: 1px solid #f0f0f0;
+}
+.form-bottom {
+	@extend %form-box-public;
+	padding: 0 40px 15px 38px;
+	border-radius: 0 0 5px 5px;
+}
+.form-middle {
+	@extend %form-box-public;
+	border-bottom: 1px solid #dfe6ec;
+	padding: 0 20px 0 38px;
+	border-radius: 5px 5px 0 0;
+	margin-top: 15px;
+}
+
+.line-form {
+    .el-form-item__content {
+        .el-form-item {
+            .el-input {
+                max-width: none;
+            }
+        }
+    }
+}

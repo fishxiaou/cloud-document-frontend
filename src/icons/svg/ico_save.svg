@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="16px" height="16px" viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ico_save</title>
+    <g id="设计页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="工序流程图-文件列表" transform="translate(-1786.000000, -160.000000)">
+            <g id="编组-16" transform="translate(1674.000000, 152.000000)">
+                <g id="-mockplus-" transform="translate(96.000000, 0.000000)">
+                    <g id="编组" transform="translate(16.000000, 8.000000)">
+                        <rect id="矩形" x="0" y="0" width="16" height="16"></rect>
+                        <polygon id="矩形" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" points="1 1 12 1 15 4 15 15 1 15"></polygon>
+                        <rect id="矩形" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round" x="5" y="1" width="4" height="6"></rect>
+                        <rect id="矩形" fill="#FFFFFF" x="4" y="10" width="8" height="2" rx="1"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

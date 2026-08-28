@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ico_quality</title>
+    <g id="设计页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="云MES首页" transform="translate(-992.000000, -732.000000)">
+            <g id="品质数据" transform="translate(968.000000, 708.000000)">
+                <g id="编组-5" transform="translate(24.000000, 24.000000)">
+                    <circle id="椭圆形" fill="#EBE8FF" cx="16" cy="16" r="16"></circle>
+                    <circle id="椭圆形" fill="#A293FF" cx="16" cy="16" r="11"></circle>
+                    <circle id="椭圆形" fill="#FFFFFF" cx="15.5" cy="16.5" r="1.5"></circle>
+                    <path d="M18.3810114,10.0570379 C18.795225,10.0570379 19.1310114,10.3928243 19.1310114,10.8070379 L19.1310114,16.5797652 C19.1310114,16.9939787 18.795225,17.3297652 18.3810114,17.3297652 C17.9667978,17.3297652 17.6310114,16.9939787 17.6310114,16.5797652 L17.6310114,10.8070379 C17.6310114,10.3928243 17.9667978,10.0570379 18.3810114,10.0570379 Z" id="矩形" fill="#FFFFFF" transform="translate(18.381011, 13.693402) rotate(45.000000) translate(-18.381011, -13.693402) "></path>
+                    <path d="M16,9 C12.1340068,9 9,12.1340068 9,16 C9,19.8659932 12.1340068,23 16,23 C19.8659932,23 23,19.8659932 23,16" id="路径" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

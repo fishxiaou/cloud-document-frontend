@@ -1,0 +1,27 @@
+::v-deep .el-tree-node__content {
+    height: 40px;
+	box-sizing: border-box;
+}
+::v-deep .el-tree--highlight-current .el-tree-node.is-current > .el-tree-node__content {
+    color: #1890ff;
+    background-color: #F6F8FA;
+}
+%tree-bg {
+    border-radius: 5px;
+    background: #ffffff;
+    border: 1px solid #f0f0f0;
+}
+.tree-page {
+    display: flex;
+    justify-content: space-between;
+    .nav {
+        width: 220px;
+        @extend %tree-bg;
+        overflow: auto;
+    }
+    .table {
+        width: calc(100% - 265px);
+        @extend %tree-bg;
+        padding: 10px 15px;
+    }
+}

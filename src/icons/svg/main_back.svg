@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="80px" height="32px" viewBox="0 0 80 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="设计页面" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="工序流程图-文件列表" transform="translate(-1674.000000, -152.000000)">
+            <g id="编组-16" transform="translate(1674.000000, 152.000000)">
+                <rect id="矩形备份-4" fill="#304156" x="0" y="0" width="80" height="32" rx="2"></rect>
+                <g id="return" transform="translate(12.000000, 8.000000)" fill="#FFFFFF" fill-rule="nonzero">
+                    <path d="M12.3260808,3.13470145 L8.46709404,3.13470145 L8.46709404,0 L1.56768903e-16,4.23352445 L8.46707145,8.46707147 L8.46707147,5.33954967 L12.6456649,5.33954967 C15.9532647,5.33954967 17.6067033,6.72488081 17.6067033,9.49556564 C17.6067033,12.3622048 15.8982208,13.7951744 12.4805559,13.7951744 L2.73521563,13.7951744 L2.73521563,16 L12.5797161,16 C17.239142,16 19.5688662,13.9016949 19.5688662,9.70510717 C19.5688662,5.32507752 17.1548377,3.13470145 12.3260808,3.13470145 Z" id="路径"></path>
+                </g>
+                <text id="带图标次按钮" font-family="PingFangSC-Regular, PingFang SC" font-size="12" font-weight="normal" fill="#FFFFFF">
+                    <tspan x="40" y="21">返回</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

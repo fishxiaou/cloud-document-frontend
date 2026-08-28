@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1,IE=IE9">
+        <meta name="renderer" content="webkit">
+        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+        <!-- <link rel="icon" href="<%= BASE_URL %>favicon.ico"> -->
+        <title><%= webpackConfig.name %></title>
+    </head>
+    <body>
+        <noscript>
+            <strong>很抱歉，如果未启用JavaScript，<%= webpackConfig.name%>无法正常工作，请启用它以继续。</strong>
+        </noscript>
+        <div id="app"></div>
+        <script type="text/javascript">
+			/* begin: 判断IE是否低于10 */
+			var IEVersion = null;
+			// 取得浏览器的userAgent字符串
+			var userAgent = navigator.userAgent;
+			// 判断是否IE<11浏览器
+			var isIE = userAgent.indexOf("compatible") > -1 && userAgent.indexOf("MSIE") > -1;
+			// 判断是否IE的Edge浏览器
+			var isEdge = userAgent.indexOf("Edge") > -1 && !isIE;
+			var isIE11 = userAgent.indexOf('Trident') > -1 && userAgent.indexOf("rv:11.0") > -1;
+			if (isIE) {
+			    var reIE = new RegExp("MSIE (\\d+\\.\\d+);");
+			    reIE.test(userAgent);
+			    var fIEVersion = parseFloat(RegExp["$1"]);
+				IEVersion = fIEVersion < 10 ? true : false;
+			} else if (isEdge) {
+			    IEVersion = false;
+			} else if (isIE11) {
+			    IEVersion = false;
+			} else {
+			    IEVersion = false; // 不是ie浏览器
+			}
+            if (IEVersion) alert('版本过低，请升级浏览器！');
+			/* end: 判断IE是否低于10 */
+			
+			// 没有启动cookie
+			if (!navigator.cookieEnabled) alert('请启动cookie，保证网页功能正常使用！');
+        </script>
+    </body>
+</html>
